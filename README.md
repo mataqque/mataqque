@@ -27,11 +27,6 @@ Me gusta empaquetar lo que se repite en librerías pequeñas y bien documentadas
 | [**dictado-voz**](https://github.com/mataqque/dictado-voz) | Dictado por voz hacia la terminal: una extensión de Chrome transcribe y envía cada frase por WebSocket a un servidor local. |
 | [**pocketbase-postgres**](https://github.com/mataqque/pocketbase-postgres) | PocketBase con PostgreSQL en lugar de SQLite: realtime, auth, archivos y panel de administración sobre una base de datos real. |
 
-## 📊 Actividad
-
-![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=mataqque&show_icons=true&hide_border=true&count_private=true)
-![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=mataqque&layout=compact&hide_border=true)
-
 ## 📫 Contacto
 
 [![X](https://img.shields.io/badge/@FlavioMataqque-000000?style=flat&logo=x&logoColor=white)](https://x.com/FlavioMataqque)
